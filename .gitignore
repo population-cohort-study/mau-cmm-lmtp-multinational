@@ -1,0 +1,32 @@
+# Individual-participant cohort data (restricted under cohort Data Use Agreements; never commit)
+data_raw/
+data_clean/
+*.[cC][sS][vV]
+*.csv.gz
+*.xlsx
+*.dat
+*.json
+*.log
+*.gz
+*.tsv
+*.dta
+*.sav
+*.xpt
+*.sas7bdat
+*.rds
+*.RData
+*.rda
+*.parquet
+*.feather
+*.zip
+*.7z
+
+# Local runtime outputs and caches
+results/
+figures/
+.Rhistory
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
